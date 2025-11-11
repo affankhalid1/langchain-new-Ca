@@ -1,0 +1,15 @@
+langchain
+langchain-groq
+langchain-community
+python-dotenv
+pydantic
+langchain_huggingface
+grandalf
+langchain-ollama
+langchain-google-genai
+langchain-experimental
+faiss-cpu
+chromadb
+wikipedia
+pydantic
+ddgs
